@@ -1,0 +1,88 @@
+
+=== New Session ===
+[2025-12-08 16:34:42] Program started
+[2025-12-08 16:36:30] Added pipe: Pipe ID: 1, Name: M 9, Length: 10.000000 km, Diameter: 11 mm, Under Repair: No
+[2025-12-08 16:36:58] Search pipes by name 'M 9': found 1 pipes
+[2025-12-08 16:37:43] Added pipe: Pipe ID: 2, Name: M 8, Length: 20.000000 km, Diameter: 20 mm, Under Repair: No
+[2025-12-08 16:37:59] Deleted pipe ID 2: Pipe ID: 2, Name: M 8, Length: 20.000000 km, Diameter: 20 mm, Under Repair: No
+[2025-12-08 16:38:08] Added pipe: Pipe ID: 3, Name: M 8, Length: 21.000000 km, Diameter: 21 mm, Under Repair: No
+
+=== New Session ===
+[2025-12-08 17:03:26] Program started
+
+=== New Session ===
+[2025-12-08 17:05:02] Program started
+
+=== New Session ===
+[2025-12-08 17:06:13] Program started
+
+=== New Session ===
+[2025-12-08 17:07:17] Program started
+
+=== New Session ===
+[2025-12-08 17:30:10] Program started
+
+=== New Session ===
+[2025-12-08 17:30:54] Program started
+
+=== New Session ===
+[2025-12-08 17:31:21] Program started
+
+=== New Session ===
+[2025-12-09 12:39:27] Program started
+[2025-12-09 12:40:36] Added new pipe
+[2025-12-09 12:41:04] Saved data to file: Test
+[2025-12-09 12:41:09] Program exited
+
+=== New Session ===
+[2025-12-09 12:48:35] Program started
+[2025-12-09 12:48:41] Added new pipe
+[2025-12-09 12:48:49] Program exited
+
+=== New Session ===
+[2025-12-09 12:50:56] Program started
+[2025-12-09 12:51:01] Added new pipe
+
+=== New Session ===
+[2025-12-09 12:53:20] Program started
+[2025-12-09 12:53:26] Added new pipe
+[2025-12-09 12:53:33] Saved data to file: Pipe
+
+=== New Session ===
+[2025-12-09 14:16:08] Program started
+[2025-12-09 14:16:31] Added new pipe
+[2025-12-09 14:16:42] Added new pipe
+[2025-12-09 14:16:48] Displayed all objects
+[2025-12-09 14:17:08] Search pipes by name '1': found 1 pipes
+[2025-12-09 14:17:21] Displayed all objects
+[2025-12-09 14:17:38] Edited pipe ID 1
+[2025-12-09 14:17:39] Displayed all objects
+[2025-12-09 14:18:04] Saved data to file: LAl
+
+=== New Session ===
+[2025-12-09 15:41:53] Program started
+[2025-12-09 15:41:59] Added new pipe
+[2025-12-09 15:42:07] Saved data to file: MMM
+[2025-12-09 15:42:09] Program exited
+
+=== New Session ===
+[2025-12-09 15:51:23] Program started
+
+=== New Session ===
+[2025-12-09 16:08:45] Program started
+[2025-12-09 16:09:37] Added new pipe
+[2025-12-09 16:09:59] Added new station
+[2025-12-09 16:10:11] Added new station
+[2025-12-09 16:10:30] Edited station ID 1
+[2025-12-09 16:10:48] Search pipes by repair status: found 1 pipes
+[2025-12-09 16:11:15] Saved data to file: Test1
+[2025-12-09 16:12:35] Program exited
+
+=== New Session ===
+[2025-12-09 16:14:54] Program started
+[2025-12-09 16:15:08] Loaded data from file: Test1
+[2025-12-09 16:15:11] Displayed all objects
+[2025-12-09 16:16:03] Added new station
+[2025-12-09 16:16:11] Added new station
+[2025-12-09 16:16:14] Displayed all objects
+[2025-12-09 16:16:40] Search stations by unused percentage: found 2 stations
